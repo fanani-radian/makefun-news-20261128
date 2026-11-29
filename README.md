@@ -1,5 +1,12 @@
 # WORLD NEWS — Saturday, 28 November 2026
 
+[![news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/c/news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/fanani-radian/makefun-news-20261128/rank.svg)](https://make.fun/c/news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/fanani-radian/makefun-news-20261128/reward.svg)](https://make.fun/c/news-image-20261128)
+
+Entry for the make.fun competition
+[`news-image-20261128`](https://make.fun/bounty/news-image-20261128) — "Sum up 28 November's world news in one image" — $100, deadline 2026-11-30T00:00:00Z. Built for [make.fun](https://make.fun).
+
 A one-page newspaper front page summing up Saturday 28 November 2026,
 drawn from scratch in this session with Pillow. 1024×1024 PNG, 225,861 bytes.
 
